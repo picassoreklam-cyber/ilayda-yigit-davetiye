@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f7f1e7" />
+  <meta property="og:title" content="İlayda & Yiğit | Nişan Daveti" />
+  <meta property="og:description" content="08 Ağustos 2026 • 19.00 • Lina Davet Florya" />
+  <title>İlayda & Yiğit | Nişan Daveti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <audio id="music" loop preload="auto">
+    <source src="assets/soft_piano_original.wav" type="audio/wav">
+  </audio>
+
+  <button id="musicToggle" class="music-toggle" aria-label="Müziği aç veya kapat">♪</button>
+
+  <main>
+    <section id="intro" class="screen intro">
+      <div class="petals" aria-hidden="true"></div>
+      <div class="monogram">İ<span>&</span>Y</div>
+      <p class="eyebrow">08 • 08 • 2026</p>
+      <p class="intro-line">Hayatın en güzel anları,<br>sevdiklerimizle anlam kazanır.</p>
+      <button id="openInvite" class="gold-btn">Davetiyeyi Aç</button>
+      <p class="hint">Dokununca müzik başlar</p>
+    </section>
+
+    <section id="envelopeScene" class="screen envelope-scene hidden">
+      <div class="envelope-wrap" id="envelope">
+        <div class="envelope-back"></div>
+        <div class="letter">
+          <div class="monogram small">İ<span>&</span>Y</div>
+          <div class="letter-title">İlayda & Yiğit</div>
+          <div class="letter-date">08 Ağustos 2026</div>
+        </div>
+        <div class="envelope-front"></div>
+        <div class="flap"></div>
+        <button id="seal" class="seal" aria-label="Mührü aç">İ&Y</button>
+      </div>
+      <p class="hint">Mühre dokunun</p>
+    </section>
+
+    <section id="content" class="content hidden">
+      <section class="panel hero">
+        <div class="monogram small">İ<span>&</span>Y</div>
+        <h1>İlayda <em>&</em> Yiğit</h1>
+        <p class="lead">Hayatlarımızı birleştirme yolunda attığımız bu güzel adımda, mutluluğumuzu bizimle paylaşmanızdan onur duyarız.</p>
+        <div class="date-grid">
+          <div><strong>08</strong><span>AĞUSTOS<br>2026</span></div>
+          <div class="divider"></div>
+          <div><strong>19.00</strong><span>SAAT</span></div>
+        </div>
+        <p class="venue-name">Lina Davet Florya</p>
+      </section>
+
+      <section class="panel countdown-panel">
+        <p class="eyebrow">Mutluluğumuza kalan</p>
+        <div id="countdown" class="countdown">
+          <div><b id="days">00</b><span>Gün</span></div>
+          <div><b id="hours">00</b><span>Saat</span></div>
+          <div><b id="minutes">00</b><span>Dakika</span></div>
+          <div><b id="seconds">00</b><span>Saniye</span></div>
+        </div>
+      </section>
+
+      <section class="panel rsvp-panel">
+        <h2>Mutluluğumuza Eşlik Eder misiniz?</h2>
+        <p>En geç <strong>30 Temmuz 2026</strong> tarihine kadar katılımınızı bildirmenizi rica ederiz.</p>
+        <form action="https://formsubmit.co/picassoreklam@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="İlayda & Yiğit RSVP Yanıtı">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <div class="choice-row">
+            <label><input type="radio" name="Katılım" value="Katılacağım" required> Katılacağım</label>
+            <label><input type="radio" name="Katılım" value="Katılamıyorum" required> Katılamıyorum</label>
+          </div>
+          <label>Adı Soyadı<input name="Ad Soyad" required autocomplete="name"></label>
+          <label>Telefon<input name="Telefon" type="tel" placeholder="05xx xxx xx xx" required autocomplete="tel"></label>
+          <label>Mesajınız<textarea name="Mesaj" rows="4" placeholder="İlayda & Yiğit’e birkaç güzel söz..."></textarea></label>
+          <button class="gold-btn" type="submit">Katılımı Gönder</button>
+          <small>Bilgiler yalnızca davet organizasyonu için kullanılacaktır.</small>
+        </form>
+      </section>
+
+      <section class="panel venue-panel">
+        <img src="assets/venue.jpg" alt="Lina Davet Florya’nın stilize görünümü">
+        <h2>Lina Davet Florya</h2>
+        <p>Atatürk Köşkü Caddesi No:35<br>Basınköy, Florya / Bakırköy, İstanbul</p>
+        <div class="action-row">
+          <a class="outline-btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/M46KDV7kAv1gaVjJ9?g_st=com.openai.chat.ShareExtension">Yol Tarifi Al</a>
+          <a class="outline-btn" href="event.ics" download>Takvime Ekle</a>
+        </div>
+      </section>
+
+      <section class="panel memories-panel">
+        <h2>Anılarımızı Birlikte Biriktirelim</h2>
+        <p>Davet sırasında çektiğiniz fotoğraf ve videoları seçerek ön izlemesini görebilirsiniz.</p>
+        <div class="upload-row">
+          <label class="upload-btn">Fotoğraf / Video Seç
+            <input id="mediaInput" type="file" accept="image/*,video/*" multiple hidden>
+          </label>
+        </div>
+        <div id="previewGrid" class="preview-grid"></div>
+        <p class="note">Bu prototipte dosyalar yalnızca telefonunuzda ön izlenir. Gerçek ortak galeri için bulut depolama bağlantısı gerekir.</p>
+      </section>
+
+      <section class="panel final-panel">
+        <div class="monogram small">İ<span>&</span>Y</div>
+        <h2>Sevgiyle Bekliyoruz</h2>
+        <p>Bazı anlar yalnızca yaşanmaz…<br>Ömür boyu hatırlanır.</p>
+        <strong>İlayda & Yiğit</strong>
+        <span>08 • 08 • 2026</span>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
